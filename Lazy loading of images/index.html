@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Відкладене завантаження зображень</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Відкладене завантаження</h1>
+        <p id="status" aria-live="polite"></p>
+        <label><input type="checkbox" id="manual"> Тільки після натискання</label>
+        <button type="button" id="load-all">Завантажити всі</button>
+    </header>
+
+    <main>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/10/800/500.webp"
+                data-srcset="https://picsum.photos/id/10/400/250.webp 400w, https://picsum.photos/id/10/800/500.webp 800w, https://picsum.photos/id/10/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Ліс у долині">
+            <figcaption>Ліс у долині</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/11/800/500.webp"
+                data-srcset="https://picsum.photos/id/11/400/250.webp 400w, https://picsum.photos/id/11/800/500.webp 800w, https://picsum.photos/id/11/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Зелений луг">
+            <figcaption>Зелений луг</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/15/800/500.webp"
+                data-srcset="https://picsum.photos/id/15/400/250.webp 400w, https://picsum.photos/id/15/800/500.webp 800w, https://picsum.photos/id/15/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Водоспад">
+            <figcaption>Водоспад</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/16/800/500.webp"
+                data-srcset="https://picsum.photos/id/16/400/250.webp 400w, https://picsum.photos/id/16/800/500.webp 800w, https://picsum.photos/id/16/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Морське узбережжя">
+            <figcaption>Морське узбережжя</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/17/800/500.webp"
+                data-srcset="https://picsum.photos/id/17/400/250.webp 400w, https://picsum.photos/id/17/800/500.webp 800w, https://picsum.photos/id/17/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Стежка в парку">
+            <figcaption>Стежка в парку</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/28/800/500.webp"
+                data-srcset="https://picsum.photos/id/28/400/250.webp 400w, https://picsum.photos/id/28/800/500.webp 800w, https://picsum.photos/id/28/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Гірський ліс">
+            <figcaption>Гірський ліс</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/29/800/500.webp"
+                data-srcset="https://picsum.photos/id/29/400/250.webp 400w, https://picsum.photos/id/29/800/500.webp 800w, https://picsum.photos/id/29/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Гори під хмарами">
+            <figcaption>Гори під хмарами</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/37/800/500.webp"
+                data-srcset="https://picsum.photos/id/37/400/250.webp 400w, https://picsum.photos/id/37/800/500.webp 800w, https://picsum.photos/id/37/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Краєвид біля води">
+            <figcaption>Краєвид біля води</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/43/800/500.webp"
+                data-srcset="https://picsum.photos/id/43/400/250.webp 400w, https://picsum.photos/id/43/800/500.webp 800w, https://picsum.photos/id/43/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500" alt="Пагорби">
+            <figcaption>Пагорби</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/49/800/500.webp"
+                data-srcset="https://picsum.photos/id/49/400/250.webp 400w, https://picsum.photos/id/49/800/500.webp 800w, https://picsum.photos/id/49/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Морський горизонт">
+            <figcaption>Морський горизонт</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/57/800/500.webp"
+                data-srcset="https://picsum.photos/id/57/400/250.webp 400w, https://picsum.photos/id/57/800/500.webp 800w, https://picsum.photos/id/57/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Природа зблизька">
+            <figcaption>Природа зблизька</figcaption>
+        </figure>
+        <figure>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                data-src="https://picsum.photos/id/76/800/500.webp"
+                data-srcset="https://picsum.photos/id/76/400/250.webp 400w, https://picsum.photos/id/76/800/500.webp 800w, https://picsum.photos/id/76/1600/1000.webp 1600w"
+                sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="800" height="500"
+                alt="Захід сонця">
+            <figcaption>Захід сонця</figcaption>
+        </figure>
+    </main>
+    <noscript>Увімкніть JavaScript, щоб побачити фотографії.</noscript>
+    <script src="main.js" defer></script>
+</body>
+
+</html>
